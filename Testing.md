@@ -1,0 +1,2 @@
+# Testing
+Because we will be using test driven development, I have created a mini map to test our code on before we build the main map. Because we are using this method we will be able to test our code all the way through development ![](http://i.imgur.com/P7eytDB.png)
