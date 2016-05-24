@@ -3,6 +3,10 @@
 + User must have a GUI to interact with
 + User may be able to save data and load new data
 + User must be able to manage resources
+ + Gold
+ + Food
+ + Men
+ + Rum
 + User must require a resource to traverse a edge
 + User must be able to battle opponents
 + User must be able to roll a dice to battle opponents
