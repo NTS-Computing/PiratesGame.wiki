@@ -1,0 +1,1 @@
+This is a game we will be developing. It is a pirate style game in which the aim is to get the highest score possible.
