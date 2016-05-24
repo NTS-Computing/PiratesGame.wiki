@@ -2,6 +2,8 @@
 + User must be able to traverse a simple graph
 + User must have a GUI to interact with
 + User may be able to save data and load new data
+ + Store worlds
+ + Load worlds
 + User must be able to manage resources
  + Gold
  + Food
