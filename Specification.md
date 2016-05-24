@@ -16,3 +16,5 @@
 + User must be able to squat 4 plates
 + User must have a total score
 + User must have a goal to achieve
++ User must be able to play blackjack
++ Hookers
