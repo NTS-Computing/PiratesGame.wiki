@@ -5,5 +5,5 @@
  + There must be two different types of location
    - Sea
    - Port
-2 The user must be able to interact with a CLI
-3 The user must have the total number of moves stored
+1 The user must be able to interact with a CLI
+1 The user must have the total number of moves stored
