@@ -1,1 +1,1 @@
-This is a game we will be developing. It is a pirate style game in which the aim is to get the highest score possible.
+This is a game we will be developing. It is a pirate style game in which the aim is to get the highest score possible. This game will utilize a graph data structure to allow the player to move from one vertex to another as long they have the required resources.
