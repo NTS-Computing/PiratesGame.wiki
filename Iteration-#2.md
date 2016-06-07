@@ -10,8 +10,8 @@
 #Hierarchy:
 * Collectible
   - Resource
-   + Rum
-   + Men
-   + Food
+    + Rum
+    + Men
+    + Food
   - Treasure
-   + Gold
+    + Gold
